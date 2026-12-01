@@ -3,32 +3,17 @@
   "position": null,
   "wins": 21,
   "losses": 11,
-  "last_bar": 1796149800000,
+  "last_bar": 1796157000000,
   "tg_offset": 127778741,
   "last_report": 1796113800.6752129,
   "win": {
-    "start": 1796130662.3309374,
-    "bars": 18,
-    "flat": 8,
-    "weak": 9,
+    "start": 1796158627.891003,
+    "bars": 0,
+    "flat": 0,
+    "weak": 0,
     "held": 0,
-    "stale": 1,
-    "best": {
-      "t": 1796136300000,
-      "side": "long",
-      "score": 4,
-      "hits": [
-        "EMA200 順勢",
-        "RSI 回檔轉強",
-        "量能放大",
-        "K 線確認"
-      ],
-      "misses": [
-        "MACD 同向",
-        "斐波那契回撤區"
-      ],
-      "trend": "多頭"
-    },
+    "stale": 0,
+    "best": null,
     "opens": [],
     "closes": []
   },
