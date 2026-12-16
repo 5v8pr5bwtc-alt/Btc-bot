@@ -3,14 +3,14 @@
   "position": null,
   "wins": 47,
   "losses": 35,
-  "last_bar": 1797405300000,
+  "last_bar": 1797408900000,
   "tg_offset": 127778741,
   "last_report": 1797400925.8961473,
   "win": {
     "start": 1797391603.662247,
-    "bars": 14,
+    "bars": 18,
     "flat": 7,
-    "weak": 5,
+    "weak": 9,
     "held": 3,
     "stale": 1,
     "best": {
